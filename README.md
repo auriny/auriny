@@ -1,8 +1,11 @@
 # 👋 Helluw!
 
-Backend Java & Minecraft Mods Developer
-
-Currently studying at OmSU, IT Faculty (FCTMC). Transitioning from GameDev to DevOps
+My name is Artyom (I go by "aur" online) and I'm:
+- Developing backend solutions in Java
+- Administering Linux servers
+- Making Minecraft mods (usually using Forge)
+- Studying at OmSU's Faculty of IT (FCTMC)
+- Transitioning from GameDev to DevOps
 
 ## ⚡ You might know me as a developer from:
 - **OmegaRPG (Cristalix, ex. McSkill)**
