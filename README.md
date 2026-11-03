@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Helluw!
 
-<!--
-**auriny/auriny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Java & Minecraft Mods Developer
 
-Here are some ideas to get you started:
+Currently studying at OmSU, IT Faculty (FCTMC). Transitioning from GameDev to DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ You might know me as a developer from:
+- **OmegaRPG (Cristalix, ex. McSkill)**
+- Pixelmon 1.16.5 (StreamCraft, Gribland, PentaCraft, McSkill)
+- GreenShape Vanilla (ex. CoS Vanilla)
+
+## 📫 Contact me:
+- [Telegram](https://t.me/auriny) 
+- [Discord](https://discordapp.com/users/411868070324207617)
