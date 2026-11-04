@@ -10,7 +10,7 @@ My name is Artyom (I go by "aur" online) and I'm:
 ## ⚡ You might know me as a developer from:
 - **OmegaRPG (Cristalix, ex. McSkill)**
 - Pixelmon 1.16.5 (StreamCraft, Gribland, PentaCraft, McSkill)
-- GreenShape Vanilla (ex. CoS Vanilla)
+- GreenShape Vanilla (formerly CoS Vanilla)
 
 ## 📫 Contact me:
 - [Telegram](https://t.me/auriny) 
