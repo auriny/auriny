@@ -2,13 +2,13 @@
 
 My name is Artyom (I go by "aur" online) and I'm:
 - Developing backend solutions in Java
-- Administering Linux servers
+- Maintaining Linux servers
 - Making Minecraft mods (usually using Forge)
-- Studying at OmSU's Faculty of IT (FCTMC)
+- Studying at OmSU's Faculty of IT
 - Transitioning from GameDev to DevOps
 
 ## ⚡ You might know me as a developer from:
-- **OmegaRPG (Cristalix, ex. McSkill)**
+- **OmegaRPG** (Cristalix, ex. McSkill)
 - Pixelmon 1.16.5 (StreamCraft, Gribland, PentaCraft, McSkill)
 - GreenShape Vanilla (formerly CoS Vanilla)
 
