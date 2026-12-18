@@ -5,7 +5,6 @@ My name is Artyom (I go by "aur" online) and I'm:
 - Maintaining Linux servers
 - Making Minecraft mods (usually using Forge)
 - Studying at OmSU's Faculty of IT
-- Transitioning from GameDev to DevOps
 
 ## ⚡ You might know me as a developer from:
 - **OmegaRPG** ([Cristalix](https://cristalix.gg), ex. [McSkill](https://mcskill.net))
