@@ -1,7 +1,7 @@
 # 👋 Helluw!
 
 My name is Artyom (I go by "aur" online) and I'm:
-- Developing backend solutions in Java
+- Developing backend solutions in Java (Spring, Quarkus + GraalVM)
 - Maintaining Linux servers
 - Making Minecraft mods (usually using Forge)
 - Studying at OmSU's Faculty of IT
@@ -12,5 +12,4 @@ My name is Artyom (I go by "aur" online) and I'm:
 - GreenShape (formerly CoS Vanilla)
 
 ## 📫 Contact me:
-- [Telegram](https://t.me/auriny) 
-- [Discord](https://discordapp.com/users/411868070324207617)
+[Email](mailto://gudilovart@gmail.com) · [Telegram](https://t.me/auriny) · [Discord](https://discordapp.com/users/411868070324207617)
